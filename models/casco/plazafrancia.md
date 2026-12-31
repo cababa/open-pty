@@ -2,22 +2,28 @@
 
 The obelisk of the Panama Canal memorial, the raised floor around it and
 five pedestals. The scene adds geometry to an empty part of tile `-1_1`.
-It replaces no mapped feature. The origin is
+It replaces no mapped feature. The mapped obelisk is
 [n5718119322 v5](https://www.openstreetmap.org/node/5718119322/history/5) at
 8.9493863, −79.5320252, or X −1322.375168, Z 2279.895834 m.
+
+**The group stands 4.4 m from that node and turns 15 degrees
+anticlockwise.** The first version stood on the node. The arcade, the stair
+and the vault front were then measured in photos, and each asked for the same
+turn. The newer mapped wall agrees with it. The [bastion notes](bovedas.md)
+give the evidence. The obelisk now stands at 8.9494252, −79.5320161, 1.0 m
+east and 4.3 m north of the node.
 
 ## What comes from the map
 
 | Feature | OSM | Use |
 | --- | --- | --- |
-| Monumento al Canal de Panamá | [n5718119322 v5](https://www.openstreetmap.org/node/5718119322/history/5) | Obelisk centre |
-| Ferdinand-Marie de Lesseps | [n5718141521 v3](https://www.openstreetmap.org/node/5718141521/history/3) | Pedestal |
-| Armand Reclus | [n5718097930 v3](https://www.openstreetmap.org/node/5718097930/history/3) | Pedestal |
-| Lucien Bonaparte Wise | [n5718111327 v3](https://www.openstreetmap.org/node/5718111327/history/3) | Pedestal |
-| Pedro J. Sosa | [n5718141522 v3](https://www.openstreetmap.org/node/5718141522/history/3) | Pedestal |
-| Leon Boyer | [n5718097830 v3](https://www.openstreetmap.org/node/5718097830/history/3) | Pedestal |
-| Baluarte de Chiriquí | [w1594967586 v1](https://www.openstreetmap.org/way/1594967586/history/1) | Inner edge limits the floor. The wall is not modeled. |
-| Footway | [w696174774 v2](https://www.openstreetmap.org/way/696174774/history/2) | Still drawn by the viewer. It crosses over the brick strip and passes under the raised floor. |
+| Monumento al Canal de Panamá | [n5718119322 v5](https://www.openstreetmap.org/node/5718119322/history/5) | Origin of the coordinates |
+| Ferdinand-Marie de Lesseps | [n5718141521 v3](https://www.openstreetmap.org/node/5718141521/history/3) | Name and order of the pedestal |
+| Armand Reclus | [n5718097930 v3](https://www.openstreetmap.org/node/5718097930/history/3) | Name and order of the pedestal |
+| Lucien Bonaparte Wise | [n5718111327 v3](https://www.openstreetmap.org/node/5718111327/history/3) | Name and order of the pedestal |
+| Pedro J. Sosa | [n5718141522 v3](https://www.openstreetmap.org/node/5718141522/history/3) | Name and order of the pedestal |
+| Leon Boyer | [n5718097830 v3](https://www.openstreetmap.org/node/5718097830/history/3) | Name and order of the pedestal |
+| Footway | [w696174774 v2](https://www.openstreetmap.org/way/696174774/history/2) | Hidden in the viewer. The brick of the [plaza](jardinfrancia.md) takes its place. |
 
 The names of the people follow the OSM tags. Sosa, Lesseps and, faintly,
 Boyer can also be read on the pedestals in the photos. The Commons
@@ -26,59 +32,74 @@ last one Wise. The generator uses Wyse.
 
 ## What is estimated
 
-OSM has no height for any of these features. The heights come from two
-photos taken by the same person on the same day. Each camera position was
-solved from the mapped points and the recorded focal length. One of the
-photos also shows the sea horizon, which fixes its tilt. The heights were
-then read from those cameras. A third photo served as a loose check.
+OSM has no height for any of these features. Three Commons photos (page IDs
+28271804, 21701212 and 78025839) were solved together against the mapped
+points, before the group was turned. Heights and widths were then read on the faces of the stone, not on
+the axis of the obelisk.
 
-The model puts the top at 17.38 m above the terrain, about 16.8 m above
-the ring where the pedestals stand. Other combinations of the photos gave
-16.8 to 19.3 m. The highest came from the only pair without the horizon
-photo. Allow about 1.5 m either way. Pedestals are 1.5 m, and the Lesseps
-one is 2.25 m. Widths, floor curves and colours are estimates too. The
-main heights, widths and floor curves are in the
-[plan](plazafrancia.plan.json). Colours, plate sizes and small trim are in
-the [generator](plazafrancia.py).
+| Reading, metres above the terrain | Photos | Model |
+| --- | --- | --- |
+| Top of the bird | 18.75 and 18.92 | 18.85 |
+| Tip of the shaft | 17.74 and 17.91 | 17.87 |
+| Foot of the shaft | 4.62 to 4.68 | 4.68 |
+| Top of the cornice | 4.20 to 4.30 | 4.28 |
+| Half width of the shaft at its foot | 0.757 to 0.795 | 0.775 |
 
-Measured from the obelisk, the mapped pedestals are 0.2 to 1.3 m from where
-the two photos place them. The model keeps the mapped positions and fits
-the kerb around them. Due north the kerb lies about 1.5 m farther out than
-the photo from above suggests.
+A fourth photo, 51953739, was solved alone from the base. It puts the joints
+of the shaft at the same heights up to 9 m and the top about 0.3 m higher.
+The scale rests on the map, so allow about 7 per cent, or 1.3 m on the total
+height. The first version of this scene used 17.38 m from two other photos.
+
+Small pedestals are 1.69 m high and the Lesseps one 2.59 m. The main
+heights, widths and floor curves are in the [plan](plazafrancia.plan.json).
+Colours and small trim are in the [generator](plazafrancia.py).
 
 ## Choices to know about
 
-- **Busts, finial and panels are plain.** The five busts are one identical
-  marker. The bird on top, the medallion and the plates have no artwork,
-  portrait, emblem or lettering, as in Parque Belisario Porras.
-- **Raised floor.** The project ground is 0 m here and the viewer draws
-  paths 0.35 m above it. The floor starts at that level. The round court is
-  lower than the ring of pedestals, as in the photos. The outer kerb is 0.25 m high,
-  about 8 cm more than the photos suggest, to keep the path hidden.
-- **Brick strip.** The real plaza around the kerb is level red brick. The
-  model has only a 1.4 m strip of it, which slopes from 0.33 m down to the
-  flat ground and softens the step. The slope is ours. It is not on site.
-- **Kerb ends.** The kerb circle misses both ends of the mapped wall. A
-  straight run closes each gap. The photo from above shows the east side
-  running on without a corner. Pedestals hide the west end in the photos.
-- **Unseen sides.** Three photos look southwest and one looks south, so none
-  shows the south or west faces of the base. Those two repeat the panel frame
-  and stay empty.
-- **Not included.** The arched wall, the steps, the lamps, the trees and
-  the Finlay plaque.
+- **Pedestals stand on an even ring.** The photos put all five 9.27 to
+  9.44 m from the obelisk, about 22.5 degrees apart. The mapped points are
+  uneven. The plan keeps both, before the turn: `en` is the mapped point and
+  `at` the one in use. The place and the turn of the group are in
+  `bovedas.plan.json` under `monument`.
+- **Busts, medallions and plates are plain.** Each bust is a simple bronze
+  head and shoulders of the right size. The oval medallions, the four dark
+  plates and the tan plate have no artwork, portrait, emblem or lettering.
+  The bird is a simple cockerel.
+- **Round floor.** The strip under the pedestals is a disc of radius
+  10.9 m around the obelisk, 0.60 m above the terrain. The real edge runs
+  about 0.9 m closer to the pedestals due north. The value matches the
+  brick plaza next to it. The south edge follows the two end arches and the
+  gallery floor held in `bovedas.plan.json`.
+- **Levels.** The brick plaza lies at 0.40, so the kerb rises 0.20 m. The
+  photos suggest about 0.08 m. The court is also at 0.40, 0.20 m below the
+  strip. The photos suggest about 0.27 m.
+- **Paving.** Thirty slabs fan out from the obelisk, every other one warmer
+  in tone, as in 73321240 and 51953739. Cracks, damp and worn paint are
+  placed by a fixed random seed and do not copy real marks.
+- **No trees.** Clipped trees stood in the court in photos from 2012 to
+  2016. The photos of 2017 and 2019 show none. No photo shows chains or
+  posts around the monument.
+- **Not included.** The arcade, the steps, the lamps, the brick plaza and
+  the Finlay plaque belong to the [bastion](bovedas.md) and the
+  [plaza](jardinfrancia.md).
 
 ## Photos
 
-| Photo | Author | Terms |
-| --- | --- | --- |
-| [Plaza de Francia, from above](https://commons.wikimedia.org/w/index.php?title=File:Plaza_de_Francia_...jpg&oldid=1231343689) | Joseph vasquez alen, 2013 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
-| [Plaza de Francia, close view](https://commons.wikimedia.org/w/index.php?title=File:.Plaza_de_Francia..jpg&oldid=1223461772) | Joseph vasquez alen, 2013 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
-| [Plaza de Francia, Panamá](https://commons.wikimedia.org/w/index.php?title=File:Plaza_de_Francia%2C_Panam%C3%A1.jpg&oldid=1248386595) | Ivo Kruusamägi, 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| [Ferdinand de Lesseps](https://commons.wikimedia.org/w/index.php?title=File:Ferdinand_de_Lesseps_-_Ciudad_de_Panam%C3%A1.jpg&oldid=1251219912) | Abraham Menahem, 2016 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Page | Photo | Author | Terms | Used for |
+| --- | --- | --- | --- | --- |
+| 28271804 | [Homenage a francia](https://commons.wikimedia.org/w/index.php?title=File:Homenage_a_francia.jpg&oldid=1301722941) | Kiwanils, 2013 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Heights, widths, pedestals, bird |
+| 21701212 | [La Plaza de Francia](https://commons.wikimedia.org/w/index.php?title=File:La_Plaza_de_Francia.JPG&oldid=1218629555) | Robinson Urriola, 2012 | CC BY-SA 3.0 | Heights, widths, shaft marks |
+| 78025839 | [Editatona, 07](https://commons.wikimedia.org/w/index.php?title=File:Editatona_Mujeres_feministas._Panam%C3%A1%2C_marzo_30_de_2019._07.jpg&oldid=971249453) | RandyNavarroB, 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Third view of the solve, state in 2019 |
+| 78025833 | [Editatona, 06](https://commons.wikimedia.org/w/index.php?title=File:Editatona_Mujeres_feministas._Panam%C3%A1%2C_marzo_30_de_2019._06.jpg&oldid=1155579266) | RandyNavarroB, 2019 | CC BY-SA 4.0 | Pedestal mouldings, kerb |
+| 51953739 | [Detalle de la Plaza de Francia](https://commons.wikimedia.org/w/index.php?title=File:Detalle_de_la_Plaza_de_Francia.jpg&oldid=1247749810) | Evelyn Barrios, 2016 | CC BY-SA 4.0 | Base, frieze, shaft joints, medallion |
+| 73321240 | [Panama 2017-03-10](https://commons.wikimedia.org/w/index.php?title=File:Panama_2017-03-10_%2832822261033%29.jpg&oldid=1327100764) | Guillaume Baviere, 2017 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | South and east faces, paving |
+| 28544214 | [Nuestra Plaza de Francia](https://commons.wikimedia.org/w/index.php?title=File:Nuestra_Plaza_de_Francia.JPG&oldid=1230916428) | Anelita Cocoa Celis, 2013 | CC BY-SA 3.0 | West face, floor from above |
+| 51748833 | [Plaza de Francia 08-078-DMHN](https://commons.wikimedia.org/w/index.php?title=File:Plaza_de_Francia_08-078-DMHN.tif&oldid=981646816) | Juan Carlos Sarli Ramírez, 2016 | CC BY-SA 4.0 | West face, plates |
 
-The photos informed observations and measurements. No photograph, texture
-or traced outline is in the model. File versions and digests are in the
-[source register](plazafrancia.sources.json).
+The [source register](plazafrancia.sources.json) also lists the four photos
+behind the first version, by Joseph vasquez alen, Ivo Kruusamägi and Abraham
+Menahem. The photos informed observations and measurements. No photograph,
+texture or traced outline is in the model.
 
 Positions come from the [Geofabrik Panama extract of 26 December 2026](https://download.geofabrik.de/central-america/panama/panama-261226.osm.pbf).
 Credit the map on public works and offer publicly used derivative databases

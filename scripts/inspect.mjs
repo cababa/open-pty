@@ -8,9 +8,18 @@ await mkdir(directory,{recursive:true})
 const list=JSON.parse(await readFile('inspections.json','utf8'))
 const landmarkCount=registry.length
 const cards={
-  'H3-plazafrancia':[.58,/Plaza de Francia · Monumento al Canal.*17 m.*Model estimate.*n5718119322/],
-  'street-plazafrancia':[.8,/Plaza de Francia · Monumento al Canal.*17 m.*Model estimate.*n5718119322/,.72],
-  'street-plazafrancia-detail':[.71,/Plaza de Francia · Monumento al Canal.*17 m.*Model estimate.*n5718119322/,.64],
+  'H3-bovedas':[.62,/Baluarte de Chiriquí · Muralla y rocas.*Model estimate.*w1594971373/],
+  'street-bovedas':[.62,/Plaza de Francia · Plaza y jardín.*Model estimate.*r9153127/],
+  'street-bovedas-detail':[.55,/Las Bóvedas · Frente.*Model estimate.*w669450977/],
+  'street-escalinata':[.6,/Baluarte de Chiriquí · Arcada.*w1594967586/],
+  'H3-paseohuertas':[.6,/Paseo Esteban Huertas · Pérgola.*Model estimate.*w141627731/],
+  'H3-jardinfrancia':[.7,/Plaza de Francia · Plaza y jardín.*Model estimate.*r9153127/],
+  'street-palaciojusticia':[.5,/Antiguo Palacio de Justicia.*Model estimate.*r17973681/],
+  'street-casasfrancia':[.5,/Casas al norte de Plaza de Francia.*Model estimate.*w301268961/],
+  'street-embajadafrancia':[.5,/Embajada de Francia.*Model estimate.*w301269010/],
+  'H3-plazafrancia':[.58,/Plaza de Francia · Monumento al Canal.*19 m.*Model estimate.*n5718119322/],
+  'street-plazafrancia':[.8,/Plaza de Francia · Monumento al Canal.*19 m.*Model estimate.*n5718119322/,.72],
+  'street-plazafrancia-detail':[.71,/Plaza de Francia · Monumento al Canal.*19 m.*Model estimate.*n5718119322/,.64],
   'sky-centro-outlets':[0.5,/Megapolis Outlets.*25 m.*Model estimate.*w146640746/],
   'street-centro-outlets':[0.5,/Megapolis Outlets.*25 m.*Model estimate.*w146640746/],
   'street-centro-outlets-detail':[0.5,/Megapolis Outlets.*25 m.*Model estimate.*w146640746/],
@@ -335,8 +344,9 @@ try {
         assert.equal(await page.locator('#zoom-road').textContent(),id.includes('-wide')?'Road':'Overview')
       }
       if (id in list) assert.ok(status.startsWith(list[id].name))
-      const civic=id.match(/^(?:sky|street)-centro-(infante|outlets)(?:-detail)?$/) ?? id.replace(/-detail$/,'').match(/^(?:street|C1)-(archivo|loteria|yacht|balboapoint|skyres|torremar|ensenada|acera|destiny|boulevard|element|atalaya|ecuador|balboasur|officecenter|sands|balboaoeste|bayview|plazapacifico|zonapaga|h2o|daniela|paseotreinta|balboa32|casas32|paseo32|parqueobalboa|crucebalboa|espana|gobernacion|artes|porras|glorieta|marina|nuovo|aquazul|vista|southbeach|balboabay|alexa|bonanza|habana|tarraco|americana|hatillo|gorgas|latino|cristorey|escuela|referencia|esquina|mundial|supreme|anayansi|bellavista|carmana|connie|clinicabv|integral|nacional|maternidad|nino|escuelapanama|innfiniti|dunas|cancun|mexico|ecuadoroeste|basilica|central34|granja|saloon|bac|rocamar|colores|green43|belle43|vista42|meridien|vistamarina|bicsa68|princesa|villamar|contraloria|davivienda|delfinesmar|gusromares|waters|delfinesnorte|parqueurraca|yoo|plazafrancia)$/)
+      const civic=id.match(/^(?:sky|street)-centro-(infante|outlets)(?:-detail)?$/) ?? id.replace(/-detail$/,'').match(/^(?:street|C1)-(archivo|loteria|yacht|balboapoint|skyres|torremar|ensenada|acera|destiny|boulevard|element|atalaya|ecuador|balboasur|officecenter|sands|balboaoeste|bayview|plazapacifico|zonapaga|h2o|daniela|paseotreinta|balboa32|casas32|paseo32|parqueobalboa|crucebalboa|espana|gobernacion|artes|porras|glorieta|marina|nuovo|aquazul|vista|southbeach|balboabay|alexa|bonanza|habana|tarraco|americana|hatillo|gorgas|latino|cristorey|escuela|referencia|esquina|mundial|supreme|anayansi|bellavista|carmana|connie|clinicabv|integral|nacional|maternidad|nino|escuelapanama|innfiniti|dunas|cancun|mexico|ecuadoroeste|basilica|central34|granja|saloon|bac|rocamar|colores|green43|belle43|vista42|meridien|vistamarina|bicsa68|princesa|villamar|contraloria|davivienda|delfinesmar|gusromares|waters|delfinesnorte|parqueurraca|yoo|plazafrancia|jardinfrancia|palaciojusticia|embajadafrancia|casasfrancia)$/)
       const park={
+        'H3-baluarte':'bovedas','H3-bovedas':'bovedas','street-escalinata':'bovedas','street-bovedas':'bovedasfrente','street-bovedas-detail':'bovedasfrente','H3-paseohuertas':'paseohuertas',
         'C1-cintanorte':'cintanorte','street-cinta-cancha':'cintanorte',
         'C1-cinta-monumento':'cintabalboa','street-cinta-balboa':'cintabalboa',
         'C1-cinta-fuente':'cintabalboa','street-cinta-fuente':'cintabalboa',

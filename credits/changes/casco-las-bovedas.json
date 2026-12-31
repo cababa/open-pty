@@ -1,0 +1,87 @@
+{
+  "key": "casco-las-bovedas",
+  "day": "2026-12-31",
+  "by": "cababa",
+  "issue": 32,
+  "detail": "detailed",
+  "summary": "Plaza de Francia and Las Bóvedas: bastion, arcade, stair, vaults, plaza, trees, pergola, former Palace of Justice, French Embassy and two houses. The obelisk moves 4.4 m and turns 15 degrees to fit the mapped wall. Heights are estimates.",
+  "agents": [
+    {
+      "role": "coordination",
+      "agent": "Claude Code",
+      "model": "Claude Opus 5.6",
+      "openWeights": "no",
+      "scope": "Shared plan, joins between scenes, cameras, tests, sources and notes"
+    },
+    {
+      "role": "modeling",
+      "agent": "Claude Code",
+      "model": "Claude Opus 5.6",
+      "openWeights": "no",
+      "scope": "Ten Blender scenes, one agent per part, and four shared libraries"
+    },
+    {
+      "role": "research",
+      "agent": "Claude Code",
+      "model": "Claude Opus 5.6",
+      "openWeights": "no",
+      "scope": "Camera positions and measurements from 35 photos"
+    },
+    {
+      "role": "review",
+      "agent": "Claude Code",
+      "model": "Claude Opus 5.6",
+      "openWeights": "no",
+      "scope": "Separate comparison of the viewer with the photos"
+    },
+    {
+      "role": "review",
+      "agent": "Claude Code",
+      "model": "Claude Fable 5.2",
+      "openWeights": "no",
+      "scope": "Advice on the plan and its limits"
+    }
+  ],
+  "changes": {
+    "scene/arbolesfrancia": {
+      "before": null,
+      "after": "9af21fdb7922b802e9f4a211e207f5038c8b60602758e45ca4618de4193662f7"
+    },
+    "scene/bovedas": {
+      "before": null,
+      "after": "455436c626df5c53e046172e825898a2313fe4434db336ecb1174976a5b26c83"
+    },
+    "scene/bovedasfrente": {
+      "before": null,
+      "after": "72b8e28b34f1586505b1647476bb95653ad0ddf073ff49d5c086d0bb6da05796"
+    },
+    "scene/casasfrancia": {
+      "before": null,
+      "after": "8758c69b5cf103dea244b5a408abf6dc028c05f1cd4bb3269f2d38f965d83712"
+    },
+    "scene/embajadafrancia": {
+      "before": null,
+      "after": "0c6e6823d346b778218709e9da0df202194a87dbc17811c4859c725ec790f831"
+    },
+    "scene/jardinfrancia": {
+      "before": null,
+      "after": "9281a90befd2d5d7cb6aecf1b487b4cf30a52e8f7532185e9cc596dd536bad73"
+    },
+    "scene/murallafrancia": {
+      "before": null,
+      "after": "93247ad22a206e67690302599ba43fa14435b075b4c0c385d3f2329574749e00"
+    },
+    "scene/palaciojusticia": {
+      "before": null,
+      "after": "cc7bfec8ff98d8fd28f83950e4cfbcf5d7e5d743c5d34d07c28a19c3685ad0b3"
+    },
+    "scene/paseohuertas": {
+      "before": null,
+      "after": "afd58763f19f5e356360c05b5f84e87924c359560c6e0baec0e1e0975c5bc1f9"
+    },
+    "scene/plazafrancia": {
+      "before": "ce2b30cdc671c7c003408defa3abe704168a8085dc0338d3f1e772ddf0627e53",
+      "after": "0173ed7e95fd5a529fab338f4ee4f1c87af831fc04fccb89cacafa5bd8c87339"
+    }
+  }
+}

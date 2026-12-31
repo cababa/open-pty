@@ -1,11 +1,11 @@
 {
   "design": {
-    "status": "Positions from pinned OSM nodes. Every height, width and floor curve is an estimate. Plain markers stand in for the sculptures. No portrait, relief artwork, emblem or lettering.",
-    "method": "Camera positions solved from two Commons photos taken by the same author on the same day (pages 28643211 and 28643233), using the mapped nodes, the recorded focal lengths and the sea horizon. Heights read from those cameras. Page 51792778 served as a loose cross-check. Subsets of the photos put the top between 16.8 and 19.3 m above the plaza floor, so allow about 1.5 m either way.",
-    "datum": "Metres above the terrain sample, which is 0 here. The viewer draws paths 0.35 m above terrain, so the surrounding paving is taken at 0.35 m. Both photos show the round court lower than the strip with the pedestals, by 0.2 to 0.3 m. The court is kept just above the drawn path, which makes the outer kerb 0.25 m high, about 0.08 m more than the photos suggest."
+    "status": "Obelisk and pedestal nodes from pinned OSM. Every height and width is an estimate. The pedestals stand on an even ring read from photos, 0.4 to 1.7 m from their mapped nodes. Plain markers stand in for the sculptures. No portrait, relief artwork, emblem or lettering.",
+    "method": "Three Commons photos (pages 28271804, 21701212 and 78025839) were solved together against the mapped points. Heights and widths were read on the faces of the stone in the two that show the whole monument, and agree within 0.2 m at the top. Page 51953739, solved alone from the base, puts the shaft joints at the same heights up to 9 m and the top about 0.3 m higher. The scale rests on the map, so allow about 7 per cent, or 1.3 m on the total height.",
+    "datum": "Metres above the terrain sample, which is 0 here. The brick plaza lies at 0.40 and the pedestals stand at 0.60, levels shared with the scenes around. The photos put the brick about 0.08 m below the kerb and the round court about 0.27 m below it. The court is kept at 0.40, just above the path the viewer draws at 0.35."
   },
   "credit": "© OpenStreetMap contributors, ODbL 1.0. Geofabrik Panama 2026-12-26.",
-  "original": "Estimated heights, widths and floor curves only · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "original": "Estimated heights, widths, pedestal ring and floor curves only · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
   "origin": {
     "node": "n5718119322",
     "version": 5,
@@ -18,205 +18,133 @@
     "sosa": {
       "node": "n5718141522",
       "version": 3,
-      "en": [
-        5.817,
-        6.702
-      ],
-      "bearing": 41
+      "en": [5.817, 6.702],
+      "bearing": 43.5,
+      "at": [6.436, 6.782],
+      "marker": [0.62, 0.9]
     },
     "boyer": {
       "node": "n5718097830",
       "version": 3,
-      "en": [
-        3.596,
-        8.926
-      ],
-      "bearing": 22
+      "en": [3.596, 8.926],
+      "bearing": 21,
+      "at": [3.351, 8.729],
+      "marker": [0.86, 1.14]
     },
     "lesseps": {
       "node": "n5718141521",
       "version": 3,
-      "en": [
-        0.121,
-        10.076
-      ],
-      "bearing": 1,
-      "tall": true
+      "en": [0.121, 10.076],
+      "bearing": -1.5,
+      "tall": true,
+      "at": [-0.245, 9.347],
+      "marker": [0.74, 0.9]
     },
     "reclus": {
       "node": "n5718097930",
       "version": 3,
-      "en": [
-        -3.222,
-        8.693
-      ],
-      "bearing": -20
+      "en": [-3.222, 8.693],
+      "bearing": -24,
+      "at": [-3.803, 8.542],
+      "marker": [0.66, 0.94]
     },
     "wyse": {
       "node": "n5718111327",
       "version": 3,
-      "en": [
-        -5.894,
-        4.999
-      ],
-      "bearing": -50
+      "en": [-5.894, 4.999],
+      "bearing": -46.5,
+      "at": [-6.782, 6.436],
+      "marker": [0.62, 0.86]
     }
   },
   "floor": {
-    "wall": {
-      "way": "w1594967586",
-      "version": 1,
-      "inset": 0.05,
-      "en": [
-        [
-          8.87,
-          5.47
-        ],
-        [
-          8.95,
-          2.63
-        ],
-        [
-          8.43,
-          0.73
-        ],
-        [
-          7.29,
-          -1.26
-        ],
-        [
-          5.96,
-          -2.62
-        ],
-        [
-          4.33,
-          -3.65
-        ],
-        [
-          2.4,
-          -4.31
-        ],
-        [
-          -0.17,
-          -4.46
-        ],
-        [
-          -2.97,
-          -3.67
-        ],
-        [
-          -4.89,
-          -2.39
-        ],
-        [
-          -6.24,
-          -0.87
-        ],
-        [
-          -7.33,
-          1.39
-        ],
-        [
-          -7.68,
-          3.21
-        ],
-        [
-          -7.63,
-          4.92
-        ]
-      ]
-    },
     "outer": {
-      "centre": [
-        0.31,
-        3.64
-      ],
-      "radius": 7.05,
-      "kerb": 0.15
-    },
-    "inner": {
-      "centre": [
-        0.45,
-        1.9
-      ],
-      "radius": 5.7,
+      "centre": [0, 0],
+      "radius": 10.9,
       "kerb": 0.18
     },
+    "inner": {
+      "centre": [0, 0.4],
+      "radius": 7.42,
+      "kerb": 0.2,
+      "from": 18,
+      "to": 155,
+      "joints": [17, 160]
+    },
+    "south": "The court runs to the gallery floor of the arcade and the strip ends at the two end arches. Both lines are held in bovedas.plan.json. Angles are degrees from east.",
     "platform": {
-      "radius": 3.1,
-      "rim": 0.03
+      "radius": 3.34,
+      "rim": 0.05
     },
     "plinth": {
-      "half": 1.75,
-      "corner": 1.15
+      "half": 2.0,
+      "corner": 1.28
     },
-    "verge": {
-      "width": 1.4,
-      "high": 0.33
-    }
+    "slabs": 30,
+    "fan": 70,
+    "lights": [8, 98, 188, 278],
+    "cover": [-4.4, 7.15]
   },
   "levels": {
     "sunken": 0.4,
     "band": 0.6,
-    "platform": 0.56,
-    "plinthEdge": 0.7,
-    "baseFoot": 0.86,
-    "blockTop": 1.23,
-    "mouldTop": 1.44,
-    "panelSill": 1.8,
-    "panelHead": 2.8,
-    "friezeFoot": 3.18,
-    "friezeTop": 3.58,
-    "corniceFoot": 3.7,
-    "corniceTop": 3.92,
-    "shaftFoot": 4.27,
-    "shoulder": 15.9,
-    "apex": 16.46,
-    "top": 17.38
+    "platform": 0.55,
+    "platformTop": 0.59,
+    "plinthEdge": 0.76,
+    "baseFoot": 0.92,
+    "blockTop": 1.45,
+    "mouldTop": 1.63,
+    "panelSill": 1.9,
+    "panelHead": 3.1,
+    "friezeFoot": 3.47,
+    "friezeTop": 3.88,
+    "corniceFoot": 3.99,
+    "corniceTop": 4.28,
+    "shaftFoot": 4.68,
+    "shoulder": 17.4,
+    "apex": 17.87,
+    "top": 18.85
   },
   "halfWidths": {
-    "block": 1.1,
-    "mould": 0.97,
-    "dado": 0.93,
-    "frieze": 0.88,
-    "cornice": 1.13,
-    "seat": 0.8,
-    "shaftFoot": 0.69,
-    "shoulder": 0.385
+    "block": 1.23,
+    "mould": 1.12,
+    "dado": 1.04,
+    "dadoTop": 0.985,
+    "panel": 0.7,
+    "frieze": 0.985,
+    "cornice": 1.25,
+    "seat": 0.9,
+    "shaftFoot": 0.775,
+    "shoulder": 0.4
   },
-  "shaftJoints": [
-    5.6,
-    6.8,
-    8.0,
-    9.1,
-    10.2,
-    11.25,
-    12.25,
-    13.2,
-    14.0
-  ],
+  "shaftJoints": [5.93, 7.31, 8.62, 9.84, 11.0, 12.1, 13.15, 14.15, 15.1],
   "medallion": {
-    "face": "north",
-    "centre": 15.0,
-    "halfHeight": 0.82,
-    "halfWidth": 0.27
+    "faces": [
+      "north",
+      "south"
+    ],
+    "centre": 16.45,
+    "halfHeight": 0.68,
+    "halfWidth": 0.25,
+    "foot": 15.43
   },
   "pedestal": {
-    "foot": 0.74,
-    "step": 0.62,
-    "shaft": 0.48,
-    "cap": 0.65,
-    "height": 1.5
+    "foot": 0.76,
+    "step": 0.67,
+    "shaft": 0.515,
+    "cap": 0.69,
+    "plate": 0.5,
+    "plateHigh": 0.085,
+    "height": 1.69
   },
   "tallPedestal": {
-    "foot": 0.78,
-    "shaftFoot": 0.7,
-    "shaftTop": 0.48,
-    "cap": 0.38,
-    "height": 2.25
+    "foot": 0.89,
+    "shaftFoot": 0.83,
+    "shaftTop": 0.6,
+    "plate": 0.49,
+    "plateHigh": 0.12,
+    "height": 2.59
   },
-  "marker": {
-    "height": 0.8,
-    "width": 0.52
-  }
+  "plate": [1.06, 0.88],
+  "note": [0.86, 0.2]
 }

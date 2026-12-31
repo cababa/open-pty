@@ -1,0 +1,587 @@
+{
+ "design": {
+  "status": "Outlines from the pinned OpenStreetMap extract. Heights, openings, planting and finishes are estimates.",
+  "method": "Twenty-five Commons photos were solved as cameras in three groups: the stair, the vault front and the promenade. Counts are read from the photos. Lengths rest on the map, so allow about 7 per cent.",
+  "datum": "Metres above the project terrain, which is 0 here. X east, Y north, from the mapped obelisk node.",
+  "correction": "The mapped obelisk and pedestals disagree with the newer wall outlines (way 1594967586, drawn 2026-12-16). The inner edge of that outline is a ring round (0.67, 3.88) that opens 15 degrees farther west than the photos show from the mapped obelisk. Three separate photo solves ask for the same 15 degrees. The obelisk, pedestals, arcade, lamps and stair therefore turn 15 degrees anticlockwise as one group and stand 4.4 m from the mapped node. The arcade ends then fall within 1.2 and 1.9 m of the outline. The palace, the embassy, the garden and the north end of the vaults stay on the map.",
+  "leftover": "The stair keeps its 37 counted steps, so its foot lies about 4 m north of the mapped bend. The vault front keeps its seven doors and their size; only the space between them grows, from 5.9 to 6.45 m, to reach the mapped corner."
+ },
+ "credit": "© OpenStreetMap contributors, ODbL 1.0. Geofabrik Panama 2026-12-26.",
+ "original": "Estimated heights, openings, curve and planting only · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+ "origin": {
+  "node": "n5718119322",
+  "version": 5,
+  "lat": 8.9493863,
+  "lon": -79.5320252,
+  "x": -1322.3751684,
+  "z": 2279.8958337
+ },
+ "monument": {
+  "at": [1.0, 4.3],
+  "turn": 15.0,
+  "note": "Centre of the obelisk, and its turn against the first photo frame. plazafrancia.plan.json is drawn before the turn."
+ },
+ "map": {
+  "wall": {
+   "way": "w1594967586",
+   "version": 1,
+   "outer": [
+    [-22.3, 17.0],
+    [-13.6, -7.3],
+    [-11.8, -10.3],
+    [-9.9, -12.8],
+    [-6.8, -15.5],
+    [-3.7, -17.1],
+    [0.3, -18.0],
+    [4.3, -17.9],
+    [8.3, -16.8],
+    [10.6, -15.5],
+    [12.5, -14.4],
+    [16.3, -9.8],
+    [23.2, 7.3]
+   ]
+  },
+  "vaults": {
+   "way": "w669450977",
+   "version": 4,
+   "en": [
+    [9.4, 13.3],
+    [23.2, 7.3],
+    [43.6, 58.0],
+    [34.4, 60.7],
+    [31.8, 54.2],
+    [26.3, 56.2]
+   ]
+  },
+  "eastWall": {
+   "way": "w1594971373",
+   "version": 1,
+   "en": [
+    [34.4, 60.7],
+    [41.5, 79.6],
+    [51.5, 103.1],
+    [42.8, 115.9],
+    [-12.7, 199.9],
+    [-6.7, 204.2],
+    [61.9, 102.3],
+    [43.6, 58.0]
+   ]
+  },
+  "rock": {
+   "way": "w1594971375",
+   "version": 1,
+   "west": [
+    [-37.7, 79.8],
+    [-36.8, 74.2],
+    [-35.7, 67.7],
+    [-39.5, 55.6],
+    [-33.5, 50.0],
+    [-22.3, 17.0]
+   ],
+   "coast": [
+    [-79.6, 133.7],
+    [-46.4, 78.1],
+    [-47.7, 67.9],
+    [-45.5, 56.7],
+    [-46.4, 44.4],
+    [-40.5, 24.5],
+    [-34.7, 16.2],
+    [-26.0, -14.5],
+    [-19.8, -23.5],
+    [-19.0, -27.2],
+    [-12.7, -28.7],
+    [-9.8, -32.2],
+    [-7.5, -36.5],
+    [1.9, -38.9],
+    [9.3, -38.8],
+    [18.3, -33.7],
+    [27.4, -51.9],
+    [27.9, -56.3],
+    [39.8, -70.6],
+    [44.3, -61.4],
+    [34.1, -48.7],
+    [23.3, -27.9],
+    [52.3, -46.5],
+    [57.0, -39.7],
+    [65.5, -59.4],
+    [68.6, -51.0],
+    [76.7, -53.4],
+    [81.6, -72.5],
+    [85.4, -78.1],
+    [91.1, -66.3],
+    [112.0, -53.3],
+    [126.1, -59.6],
+    [120.8, -43.1],
+    [107.9, -31.8],
+    [87.1, -27.8],
+    [74.5, -27.8],
+    [64.8, -23.5],
+    [27.2, -3.0],
+    [33.8, 3.2],
+    [65.4, 1.8],
+    [79.7, 6.3],
+    [76.6, 11.0],
+    [67.1, 14.2],
+    [60.0, 32.6],
+    [53.7, 37.1],
+    [57.7, 43.4],
+    [78.9, 41.1],
+    [89.0, 47.1],
+    [82.0, 58.6],
+    [82.5, 61.5],
+    [102.4, 76.7],
+    [103.1, 82.8],
+    [97.9, 86.6],
+    [88.9, 85.1],
+    [93.3, 95.4],
+    [88.7, 114.0],
+    [74.5, 113.9],
+    [62.7, 112.0],
+    [61.9, 102.3]
+   ]
+  },
+  "steps": {
+   "way": "w112727134",
+   "version": 5,
+   "en": [
+    [-19.2, 17.7],
+    [-10.3, -4.6]
+   ]
+  },
+  "paseo": {
+   "way": "w141627731",
+   "version": 8,
+   "en": [
+    [-10.3, -4.6],
+    [-5.8, -11.2],
+    [-0.8, -15.1],
+    [4.8, -16.3],
+    [10.1, -14.7],
+    [12.6, -12.0],
+    [17.9, -1.5],
+    [56.4, 95.3],
+    [1.4, 186.5]
+   ]
+  },
+  "plaza": {
+   "relation": "r9153127",
+   "version": 5,
+   "west": [
+    [-22.3, 17.0],
+    [-33.5, 50.0],
+    [-39.5, 55.6],
+    [-35.7, 67.7],
+    [-36.8, 74.2]
+   ],
+   "north": [
+    [-36.8, 74.2],
+    [13.0, 82.6]
+   ],
+   "east": [
+    [13.0, 82.6],
+    [17.7, 58.3],
+    [26.3, 56.2]
+   ]
+  },
+  "garden": {
+   "way": "w140631654",
+   "version": 10,
+   "en": [
+    [-24.0, 57.8],
+    [-11.4, 22.1],
+    [7.3, 26.3],
+    [12.0, 38.8],
+    [12.4, 47.2],
+    [9.7, 62.8],
+    [8.1, 64.0]
+   ]
+  },
+  "parking": {
+   "way": "w696955477",
+   "version": 6,
+   "en": [
+    [-37.7, 79.8],
+    [-16.5, 83.5],
+    [-19.8, 103.1],
+    [7.9, 108.9],
+    [13.0, 82.6],
+    [-36.8, 74.2]
+   ]
+  },
+  "culture": {
+   "relation": "r17973681",
+   "version": 2,
+   "en": [
+    [16.3, 108.2],
+    [15.9, 110.9],
+    [42.8, 115.9],
+    [51.5, 103.1],
+    [41.5, 79.6],
+    [34.4, 60.7],
+    [19.6, 58.3],
+    [16.6, 76.1],
+    [15.2, 75.9],
+    [14.0, 84.3],
+    [15.4, 84.5],
+    [13.2, 99.2],
+    [11.8, 99.0],
+    [10.7, 107.4]
+   ]
+  },
+  "arosemena": {
+   "node": "n5718111923",
+   "version": 3,
+   "en": [-14.0, 67.5]
+  },
+  "lorenzo": {
+   "node": "n6545348015",
+   "version": 2,
+   "en": [-26.9, 44.7]
+  },
+  "finlay": {
+   "node": "n5718119323",
+   "version": 4,
+   "en": [-6.2, -0.9]
+  },
+  "trees": {
+   "nodes": [
+    "n6553913399 v2",
+    "n6553913400 v2",
+    "n6553913401 v2",
+    "n6553913402 v1"
+   ],
+   "en": [
+    [-17.6, 47.5],
+    [-14.8, 56.9],
+    [-0.3, 36.7],
+    [-41.9, 64.4]
+   ]
+  },
+  "cultureCourt": {
+   "way": "w1311088831",
+   "version": 1,
+   "en": [
+    [29.0, 102.7],
+    [38.2, 104.1],
+    [40.0, 101.3],
+    [34.5, 87.2],
+    [31.7, 86.7]
+   ]
+  },
+  "cultureLow": {
+   "way": "w1311088833",
+   "version": 2,
+   "en": [
+    [16.6, 76.1],
+    [19.9, 76.5],
+    [20.5, 73.3],
+    [34.3, 75.5],
+    [33.8, 78.4],
+    [41.5, 79.6],
+    [34.4, 60.7],
+    [19.6, 58.3]
+   ]
+  },
+  "embassy": {
+   "way": "w301269010",
+   "version": 12,
+   "en": [
+    [-30.3, 131.7],
+    [-56.4, 126.5],
+    [-49.3, 114.1],
+    [-39.4, 116.1],
+    [-39.0, 113.7],
+    [-43.6, 112.8],
+    [-41.9, 104.5],
+    [-39.3, 105.0],
+    [-36.8, 92.5],
+    [-23.0, 95.2],
+    [-27.2, 116.0],
+    [-27.7, 118.4]
+   ]
+  },
+  "embassyRoofs": [
+   {
+    "way": "w1384460261",
+    "version": 1,
+    "en": [
+     [-27.2, 116.0],
+     [-39.0, 113.7],
+     [-43.6, 112.8],
+     [-41.9, 104.5],
+     [-39.3, 105.0],
+     [-36.8, 92.5],
+     [-23.0, 95.2]
+    ]
+   },
+   {
+    "way": "w1384460262",
+    "version": 1,
+    "en": [
+     [-39.4, 116.1],
+     [-27.7, 118.4],
+     [-30.3, 131.7],
+     [-56.4, 126.5],
+     [-49.3, 114.1]
+    ]
+   }
+  ],
+  "court": {
+   "way": "w1594967586",
+   "version": 1,
+   "note": "Inner edge of the same outline, between the two end arches.",
+   "en": [
+    [8.95, 2.63],
+    [8.43, 0.73],
+    [7.29, -1.26],
+    [5.96, -2.62],
+    [4.33, -3.65],
+    [2.4, -4.31],
+    [-0.16, -4.46],
+    [-2.97, -3.67],
+    [-4.89, -2.39],
+    [-6.24, -0.87],
+    [-7.33, 1.39],
+    [-7.68, 3.21]
+   ]
+  }
+ },
+ "built": {
+  "note": "Lines that leave the map, merged over it when the generators load the plan. The sea wall follows the stair; its first three points move 1.3 m or less across the wall, and the bend 3 m along it.",
+  "wall": {
+   "outer": [
+    [-22.08, 20.11],
+    [-13.48, -3.9],
+    [-11.45, -10.0],
+    [-9.9, -12.8],
+    [-6.8, -15.5],
+    [-3.7, -17.1],
+    [0.3, -18.0],
+    [4.3, -17.9],
+    [8.3, -16.8],
+    [10.6, -15.5],
+    [12.5, -14.4],
+    [16.3, -9.8],
+    [23.2, 7.3]
+   ]
+  },
+  "rock": {
+   "west": [
+    [-37.7, 79.8],
+    [-36.8, 74.2],
+    [-35.7, 67.7],
+    [-39.5, 55.6],
+    [-33.5, 50.0],
+    [-22.08, 20.11]
+   ]
+  },
+  "plaza": {
+   "west": [
+    [-22.08, 20.11],
+    [-33.5, 50.0],
+    [-39.5, 55.6],
+    [-35.7, 67.7],
+    [-36.8, 74.2]
+   ]
+  },
+  "steps": {
+   "en": [
+    [-18.65, 21.54],
+    [-10.3, -4.6]
+   ]
+  }
+ },
+ "arcade": {
+  "centre": [1.23, 3.84],
+  "radius": 7.9,
+  "from": 36.0,
+  "to": -191.5,
+  "bays": 9,
+  "archWidth": 2.9,
+  "spring": 3.65,
+  "crown": 5.12,
+  "backRadius": 10.9,
+  "ends": {
+   "east": [
+    [8.83, 12.35],
+    [7.61, 8.48]
+   ],
+   "west": [
+    [-6.51, 5.41],
+    [-10.34, 7.21]
+   ],
+   "archWidth": 2.3,
+   "spring": 3.7,
+   "crown": 4.85
+  },
+  "terrace": {
+   "note": "Kerb of the raised concrete terrace, one step up. Read from pages 21880927, 28412185 and 21548293. The south side between the last two points is not measured.",
+   "kerb": [
+    [9.29, 12.01],
+    [18.0, 10.41],
+    [15.52, 6.12],
+    [11.68, -3.09],
+    [-8.66, -1.39]
+   ]
+  },
+  "lamps": [
+   [9.24, 11.79],
+   [7.92, 8.22],
+   [9.41, 4.59],
+   [9.25, 1.33],
+   [7.65, -1.58],
+   [5.11, -3.71],
+   [1.78, -4.4],
+   [-1.41, -3.7],
+   [-4.21, -1.75],
+   [-6.0, 1.08],
+   [-6.48, 4.78],
+   [-10.85, 6.41]
+  ],
+  "lampNote": "Twelve lamps, one on each parapet pier, foot 6.86 and top 9.59. No lamp stands on the vault or sea parapets."
+ },
+ "vaultFront": {
+  "south": [8.83, 12.35],
+  "north": [26.3, 56.2],
+  "doors": 7,
+  "firstDoor": 3.9,
+  "doorPitch": 6.45,
+  "opening": {
+   "sill": 0.58,
+   "spring": 3.4,
+   "crown": 3.59,
+   "width": 1.55
+  },
+  "surround": {
+   "width": 2.2,
+   "jambTop": 3.28,
+   "crown": 3.86
+  },
+  "plinth": 0.85,
+  "cornice": [5.57, 5.77],
+  "coping": [6.69, 6.85],
+  "sign": {
+   "s": 33.1,
+   "z": [4.3, 5.2],
+   "note": "Between the fifth and sixth doors."
+  },
+  "plate": {
+   "s": [1.3, 1.8],
+   "z": [1.8, 2.2]
+  },
+  "end": "Free corner. An open gap of 3.15 m follows, then the white south wall of the theatre with palms, shrubs and condensers at its foot. No photo shows a wall, gate or steps in it."
+ },
+ "levels": {
+  "ground": 0.0,
+  "brick": 0.4,
+  "floor": 0.6,
+  "deck": 5.85,
+  "coping": 6.85,
+  "lampTop": 9.59,
+  "street": 0.35,
+  "sea": -1.4
+ },
+ "stair": {
+  "top": [
+   [-10.34, 7.21],
+   [-16.02, 5.18]
+  ],
+  "down": [-0.337, 0.9415],
+  "risers": 37,
+  "flights": [
+   {
+    "risers": 13,
+    "tread": 0.32
+   },
+   {
+    "risers": 13,
+    "tread": 0.345
+   },
+   {
+    "risers": 11,
+    "tread": 0.4
+   }
+  ],
+  "landings": [2.05, 2.26],
+  "run": 16.29,
+  "width": {
+   "top": 4.36,
+   "lowerLanding": 4.7,
+   "foot": 6.0
+  },
+  "sideWall": 0.85,
+  "parapet": 0.82,
+  "notch": {
+   "along": 16.1,
+   "plazaEdge": 1.6,
+   "seaEdge": 1.4,
+   "stairArm": 3.6,
+   "stairArmDrop": 1.0,
+   "lowArm": 0.8,
+   "lowArmRise": 0.9
+  },
+  "note": "From the arch corner outwards: side wall, steps, sea parapet. Steps counted on pages 21845913, 28609435, 28374379, 28554336 and 28246508."
+ },
+ "seawall": {
+  "batter": 0.1,
+  "thickness": 0.6,
+  "copingSouth": 6.65,
+  "lowWall": {
+   "byStair": 2.55,
+   "north": 1.45,
+   "ledge": 1.45
+  },
+  "note": "copingSouth is the sea parapet from the stair round to the paseo. The low wall runs from the bend at the stair foot along the plaza: byStair as far as the sentry box, north beyond it."
+ },
+ "pergola": {
+  "ribs": 19,
+  "first": 20.0,
+  "last": 92.0,
+  "posts": 5.6,
+  "spring": 2.75,
+  "crown": 3.4,
+  "walk": [7.8, 7.2],
+  "start": [47.1, 116.4],
+  "end": [7.1, 176.3],
+  "note": "first and last are metres along the sea wall from its bend at (61.9, 102.3). start and end are walk centres. One lantern hangs in each bay. Seventeen ribs counted on page 28541777, two inferred. Pages 28009928, 19780661 and 21737400 show 15 to 19 m of open walk before the first rib, and it stands past the corner of the palace."
+ },
+ "paseoNorth": {
+  "holdTo": [56.4, 95.3],
+  "foot": [1.4, 186.5],
+  "deckAtSteps": 2.2,
+  "note": "The real paseo meets a street that climbs. The project terrain is flat here, so the northern half slopes down to it. That slope is ours. The steps follow the last rib."
+ },
+ "brickNorth": {
+  "note": "Photos of 2024 show brick from the plaza to the kerb of the embassy. Its edge is an estimate.",
+  "en": [
+   [-37.7, 79.8],
+   [-38.9, 91.0],
+   [-23.4, 93.9],
+   [-18.3, 94.9],
+   [-16.5, 83.5]
+  ]
+ },
+ "seams": {
+  "deckNorth": [
+   [34.4, 60.7],
+   [43.6, 58.0]
+  ],
+  "arcadeFloor": 10.9,
+  "vaultReturn": [26.3, 56.2],
+  "stairFoot": [-22.08, 20.11],
+  "lowWall": [
+   [-22.08, 20.11],
+   [-33.5, 50.0]
+  ],
+  "eastWall": [23.2, 7.3],
+  "gardenSouth": [
+   [-11.4, 22.1],
+   [7.3, 26.3]
+  ],
+  "theatre": [
+   [19.6, 58.3],
+   [34.4, 60.7]
+  ],
+  "note": "stairFoot: stair, low wall, brick and rock meet here. gardenSouth: the mapped kerb, now within about 2 m of the photos. theatre: palace wall across the open gap from vaultReturn. arcadeFloor is a radius round monument.at."
+ }
+}

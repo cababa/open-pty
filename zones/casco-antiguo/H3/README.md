@@ -4,13 +4,13 @@
 
 Plaza de Francia, Las Bóvedas, Paseo Esteban Huertas, waterfront.
 
-[Open in 3D](https://rolilink.github.io/open-pty/map/#H3-plazafrancia) · Issue [#32](https://github.com/Rolilink/open-pty/issues/32)
+[Open in 3D](https://rolilink.github.io/open-pty/map/#H3-bovedas) · Issue [#32](https://github.com/Rolilink/open-pty/issues/32)
 
 
 
 ## One task to try
 
-Trace a short segment of Paseo Esteban Huertas and verify the drop to the sea wall.
+Photograph the drop from Paseo Esteban Huertas to the rocks, with something of known height beside the wall.
 
 Read the discussion on [#32](https://github.com/Rolilink/open-pty/issues/32) before starting. Comment with the feature ID or the street limits you will cover. A source check is a useful contribution on its own.
 

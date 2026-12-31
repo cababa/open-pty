@@ -808,6 +808,17 @@ const fieldViews = [
   ['H3-plazafrancia','Plaza de Francia · Obelisco',-1322.4,2276,85,150,27,6],
   ['street-plazafrancia','Plaza de Francia · Paseo',-1320.4,2276,21,172,-14],
   ['street-plazafrancia-detail','Plaza de Francia · Pedestales',-1320.9,2274.4,13.2,178,-5],
+  ['H3-bovedas','Las Bóvedas · Baluarte de Chiriquí',-1312.4,2257.9,120.7,-38.7,17.3,4],
+  ['street-bovedas','Las Bóvedas · Frente',-1303.6,2242.5,26,-44.3,-1.2],
+  ['street-bovedas-detail','Las Bóvedas · Puertas',-1302.4,2253.1,13.5,-89.9,-2],
+  ['street-escalinata','Plaza de Francia · Escalinata',-1335.9,2271.9,26.5,-164.6,-3.4],
+  ['H3-baluarte','Las Bóvedas · Mirador del baluarte',-1323.4,2274.9,23.6,38.1,4.9,6.6],
+  ['H3-paseohuertas','Paseo Esteban Huertas · Pérgola',-1276.9,2158.9,23.3,33.1,0.6,7.3],
+  ['H3-jardinfrancia','Plaza de Francia · Jardín',-1332.4,2230.9,43.2,94.3,21.7,1],
+  ['street-jardinfrancia','Plaza de Francia · Plaza',-1326.4,2227.9,35.8,-153.4,-1.5],
+  ['street-palaciojusticia','Antiguo Palacio de Justicia · Frente',-1305.4,2192.9,33.8,-63.4,-6.7],
+  ['street-casasfrancia','Plaza de Francia · Casas del norte',-1325.4,2168.9,22.9,-27.7,-9.9],
+  ['street-embajadafrancia','Embajada de Francia · Pórtico',-1353.4,2186.9,24.2,16.9,-7],
   ['Z3-pedro','Pedro Miguel · Twin locks',-10173,-5178,568,137,41,24],
   ['Z3-gates','Pedro Miguel · Pacific end',-10028,-5049,135,70,30,20],
   ['Z3-upper','Pedro Miguel · Upper approach',-10314,-5304,179,-113,24,28],
@@ -1024,13 +1035,13 @@ canvas.addEventListener('pointermove',event=>{
   dirty = true
 })
 controls.addEventListener('change',()=>{dirty = true})
-const balboaStreet=id=>/^street-(acera|skyres|balboapoint|yacht|torremar|ensenada|destiny|boulevard|element|atalaya|ecuador|balboasur|officecenter|sands|balboaoeste|bayview|plazapacifico|zonapaga|h2o|daniela|paseotreinta|balboa32|casas32|paseo32|parqueobalboa|crucebalboa|espana|gobernacion|artes|porras|glorieta|marina|nuovo|aquazul|vista|southbeach|balboabay|alexa|bonanza|habana|tarraco|americana|hatillo|gorgas|latino|cristorey|escuela|referencia|esquina|mundial|supreme|anayansi|bellavista|carmana|connie|clinicabv|integral|nacional|maternidad|nino|escuelapanama|innfiniti|dunas|cancun|mexico|ecuadoroeste|basilica|central34|granja|saloon|bac|rocamar|colores|green43|belle43|vista42|meridien|vistamarina|bicsa68|princesa|villamar|contraloria|davivienda|delfinesmar|gusromares|waters|delfinesnorte|parqueurraca|yoo|plazafrancia)$/.test(id.replace(/-detail$/,''))
+const balboaStreet=id=>/^street-(acera|skyres|balboapoint|yacht|torremar|ensenada|destiny|boulevard|element|atalaya|ecuador|balboasur|officecenter|sands|balboaoeste|bayview|plazapacifico|zonapaga|h2o|daniela|paseotreinta|balboa32|casas32|paseo32|parqueobalboa|crucebalboa|espana|gobernacion|artes|porras|glorieta|marina|nuovo|aquazul|vista|southbeach|balboabay|alexa|bonanza|habana|tarraco|americana|hatillo|gorgas|latino|cristorey|escuela|referencia|esquina|mundial|supreme|anayansi|bellavista|carmana|connie|clinicabv|integral|nacional|maternidad|nino|escuelapanama|innfiniti|dunas|cancun|mexico|ecuadoroeste|basilica|central34|granja|saloon|bac|rocamar|colores|green43|belle43|vista42|meridien|vistamarina|bicsa68|princesa|villamar|contraloria|davivienda|delfinesmar|gusromares|waters|delfinesnorte|parqueurraca|yoo|plazafrancia|bovedas|escalinata|jardinfrancia|palaciojusticia|embajadafrancia|casasfrancia)$/.test(id.replace(/-detail$/,''))
 const atPavement=id=>id.startsWith('street-centro-')||balboaStreet(id)||id==='street-loteria'||id==='street-archivo'||id.startsWith('street-cinta-')
 const pavementViews=new Set(fieldViews.filter(([id])=>atPavement(id)).map(([,label])=>label))
 const pavementEye=2.04
 function inspect(id,immediate=true) {
   closeDrive()
-  controls.minDistance=['S3-steps','C1-ramp','C1-miramar-entry','C1-archivo','C1-cinta-monumento','C1-cintamirador','C1-cinta-gazebo','C1-cinta-puente-sur','C1-boulevard','C1-daniela','C1-paseotreinta','C1-balboa32','C1-casas32','C1-paseo32','C1-parqueobalboa','C1-crucebalboa','C1-espana','C1-gobernacion','C1-artes','C1-porras','C1-glorieta'].includes(id)||id.startsWith('street-')?12:80
+  controls.minDistance=['S3-steps','C1-ramp','C1-miramar-entry','C1-archivo','C1-cinta-monumento','C1-cintamirador','C1-cinta-gazebo','C1-cinta-puente-sur','C1-boulevard','C1-daniela','C1-paseotreinta','C1-balboa32','C1-casas32','C1-paseo32','C1-parqueobalboa','C1-crucebalboa','C1-espana','C1-gobernacion','C1-artes','C1-porras','C1-glorieta','H3-baluarte','H3-paseohuertas','H3-jardinfrancia'].includes(id)||id.startsWith('street-')?12:80
   const row = [...inspectionViews,...fieldViews].find(r=>r[0]===id) ?? creditCamera(id,models,project,elevation)
   if(!row) return select(0,true)
   const [,label,x,z,d,b,pitch]=row
